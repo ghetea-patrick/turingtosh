@@ -660,7 +660,7 @@ class Info:
             lines.append(" ".join(cells))
 
             if label := _BB_MARKS.get(record[0]):
-                lines.append(f"{label} {'_' * max(0, rowwidth - len(label) - 1)}")
+                lines.append(f"{label} {'-' * max(0, rowwidth - len(label) - 1)}")
 
         return "\n".join(lines)
 

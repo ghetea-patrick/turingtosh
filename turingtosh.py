@@ -1,6 +1,6 @@
 from __future__      import annotations
 
-from array            import array
+from array           import array
 from collections.abc import Callable, Iterator, Sequence
 from dataclasses     import dataclass
 from inspect         import signature
@@ -654,7 +654,7 @@ class Info:
                 if index == head:
                     cells.append("◉ " if symbol else "◎ ")
                 else:
-                    cells.append("██" if symbol else "░░")
+                    cells.append("◆" if symbol else "◇")
 
             lines.append(row)
             lines.append(" ".join(cells))

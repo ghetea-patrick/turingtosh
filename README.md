@@ -58,10 +58,10 @@ Output:
 
 ```text
 |0| A(0) >> B(1) |
-░░ ░░ ░░ ◉  ░░ ░░ ░░
+◇ ◇ ◇ ◉  ◇ ◇ ◇
 BB1 --------------
 |1| B(1) >> HALT |
-░░ ░░ ░░ ◉  ░░ ░░ ░░
+◇ ◇ ◇ ◉  ◇ ◇ ◇
 ```
 
 The first transition writes `1`, so the head marker becomes `◉`. The second transition enters `HALT`. The requested limit was 42, but the machine had other plans and finished after two transitions.
@@ -336,8 +336,8 @@ Each transition is printed above the tape snapshot produced by that transition.
 
 | Display | Meaning |
 |---|---|
-| `░░` | Cell contains `0` |
-| `██` | Cell contains `1` |
+| `◇` | Cell contains `0` |
+| `◆` | Cell contains `1` |
 | `◎` | Head is over a cell containing `0` |
 | `◉` | Head is over a cell containing `1` |
 | `->` | Head actually moved right during this transition |

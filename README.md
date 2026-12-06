@@ -4,6 +4,23 @@
 
 Turingtosh is a small Python DSL for defining and running deterministic, binary Turing machines. States are represented by **Sockets**, transitions by **Jumpers**, and the execution trace is rendered as a compact table with a visual tape. The notation stays close to the machine itself, without making you write a miniature interpreter just to describe one.
 
+> [!IMPORTANT]
+> **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
+>
+> ```bash
+> pip install yapping-turingtosh
+> ```
+>
+> Then import it in Python using the module name, minus the `yapping-` prefix:
+>
+> ```python
+> import turingtosh
+> ```
+>
+> Remember: `yapping-turingtosh` is the package name; `turingtosh` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+>
+> Happy hacking!
+
 [What it does](#what-it-does) · [Get started](#get-started) · [A quick example](#a-quick-example) · [How it fits together](#how-it-fits-together) · [Run a machine](#run-a-machine) · [Inspect the trace](#inspect-the-trace) · [Reference](#reference) · [Canonical style](#canonical-style) · [Examples](#examples) · [Good to know](#good-to-know) · [Design notes](#design-notes)
 
 ## What it does

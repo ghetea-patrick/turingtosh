@@ -8,16 +8,16 @@ Turingtosh is a small Python DSL for defining and running deterministic, binary 
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
 > ```bash
-> pip install yapping-turingtosh
+> pip install wowland-turingtosh
 > ```
 >
-> Then import it in Python using the module name, minus the `yapping-` prefix:
+> Then import it in Python using the module name, minus the `wowland-` prefix:
 >
 > ```python
 > import turingtosh
 > ```
 >
-> Remember: `yapping-turingtosh` is the package name; `turingtosh` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+> Remember: `wowland-turingtosh` is the package name; `turingtosh` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
 >
 > Happy hacking!
 

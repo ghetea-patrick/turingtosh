@@ -4,6 +4,9 @@
 
 Turingtosh is a small Python DSL for defining and running deterministic, binary Turing machines. States are represented by **Sockets**, transitions by **Jumpers**, and the execution trace is rendered as a compact table with a visual tape. The notation stays close to the machine itself, without making you write a miniature interpreter just to describe one.
 
+> [!TIP]
+> Want to keep up with the latest changes, release notes, news, or updates across my projects? Visit **[wowland.org](https://wowland.org)**, where I list all my projects and keep you up to date with what I'm working on.
+
 > [!IMPORTANT]
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
